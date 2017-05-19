@@ -10,3 +10,7 @@ All information about items and their crafting recipes can be found in-game in i
 
 ## Config
 All items can be disabled/enabled in the config.
+
+## Screenshots
+Some of the many stupid items in this mod.
+![Stupid Items](https://i.gyazo.com/0abb38ec71bd5365fb8d0cddc8bfb140.png)
