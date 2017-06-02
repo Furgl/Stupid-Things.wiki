@@ -15,3 +15,9 @@ All items can be disabled/enabled in the config.
 ## Screenshots
 Some of the many stupid items in this mod.
 ![Stupid Items](https://i.gyazo.com/0abb38ec71bd5365fb8d0cddc8bfb140.png)
+
+## Spotlights (v1.0 - Outdated)
+[![](https://img.youtube.com/vi/C_E7HMyBGEw/0.jpg)](https://www.youtube.com/watch?v=C_E7HMyBGEw)
+[![](https://img.youtube.com/vi/5mF97n2Ipw4/0.jpg)](https://www.youtube.com/watch?v=5mF97n2Ipw4)
+[![](https://img.youtube.com/vi/1JicHqNv4qo/0.jpg)](https://www.youtube.com/watch?v=1JicHqNv4qo)
+[![](https://img.youtube.com/vi/ahQkOhhiVpM/0.jpg)](https://www.youtube.com/watch?v=ahQkOhhiVpM)
