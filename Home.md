@@ -1,6 +1,8 @@
 ![Stupid Things](https://gyazo.com/99f63fc3a87fee22fac35c218f4ad240.png)  
 Stupid Things adds a bunch of random, stupid items. Enjoy!
 
+Ideas, suggestions, and feedback are welcome!
+
 ## Item Catalog
 The Item Catalog is an item that shows all current items in Stupid Things. It can be crafted by combining a book and a block of dirt.
 ![Item Catalog](https://i.gyazo.com/24bf010414f37bde63bbc7e33c085fec.png)  
