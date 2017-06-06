@@ -1,5 +1,5 @@
 ![Stupid Things](https://gyazo.com/99f63fc3a87fee22fac35c218f4ad240.png)  
-Stupid Things adds a bunch of random, stupid items. Enjoy!
+Stupid Things adds a bunch of random, sometimes stupid, items. Enjoy!
 
 Ideas, suggestions, and feedback are welcome!
 
