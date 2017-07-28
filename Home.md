@@ -3,6 +3,11 @@ Stupid Things adds a bunch of random, sometimes stupid, items. Enjoy!
 
 Ideas, suggestions, and feedback are welcome!
 
+## Current Items
+These are the current items in the mod.
+![Items 1](https://i.gyazo.com/ab53d44788fc1982e6e0afb81584bf26.png)
+![Items 2](https://i.gyazo.com/78230518334a85c926a6e6fe85a709b6.png)
+
 ## Item Catalog
 The Item Catalog is an item that shows all current items in Stupid Things. It can be crafted by combining a book and a block of dirt.
 ![Item Catalog](https://i.gyazo.com/24bf010414f37bde63bbc7e33c085fec.png)  
